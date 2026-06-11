@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    -45deg,
+    #ff0080,
+    #7928ca,
+    #00c6ff,
+    #2afadf,
+    #ffcc70);
+
+    background-size:400% 400%;
+    animation:bgmove 12s ease infinite;
+}
+
+@keyframes bgmove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:450px;
+    text-align:center;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+    padding:35px;
+
+    box-shadow:
+    0 0 20px rgba(255,255,255,0.4),
+    0 0 40px rgba(255,0,255,0.3);
+}
+
+h1{
+    color:white;
+    margin-bottom:15px;
+}
+
+#clock{
+    font-size:55px;
+    font-weight:bold;
+
+    background:linear-gradient(
+    90deg,
+    #ff6b6b,
+    #feca57,
+    #48dbfb,
+    #1dd1a1,
+    #5f27cd);
+
+    background-size:300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:rainbow 5s linear infinite;
+}
+
+@keyframes rainbow{
+    from{background-position:0%;}
+    to{background-position:300%;}
+}
+
+#date{
+    color:white;
+    margin-top:10px;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+hr{
+    border:none;
+    height:2px;
+    background:white;
+    margin:25px 0;
+}
+
+#stopwatch{
+    font-size:50px;
+    font-weight:bold;
+    color:white;
+
+    text-shadow:
+    0 0 10px #ff00ff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff;
+
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+button{
+    border:none;
+    padding:12px 20px;
+    border-radius:30px;
+
+    font-size:16px;
+    font-weight:bold;
+    color:white;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+    45deg,
+    #ff6b6b,
+    #ff9f43,
+    #48dbfb);
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-4px) scale(1.05);
+
+    box-shadow:
+    0 0 15px white,
+    0 0 25px #48dbfb;
+}
